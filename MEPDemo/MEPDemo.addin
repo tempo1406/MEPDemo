@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>MEP Demo</Name>
+    <Assembly>MEPDemo.dll</Assembly>
+    <AddInId>A1B2C3D4-E5F6-4A5B-8C7D-9E0F1A2B3C4D</AddInId>
+    <FullClassName>MEPDemo.Application</FullClassName>
+    <VendorId>MEP</VendorId>
+    <VendorDescription>MEP Demo Add-in</VendorDescription>
+  </AddIn>
+</RevitAddIns>
